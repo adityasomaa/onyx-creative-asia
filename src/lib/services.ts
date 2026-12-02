@@ -228,6 +228,7 @@ export const SERVICES: Service[] = [
  * project's documented scope; the case studies themselves are unchanged.
  */
 const PROJECT_DISCIPLINES: Record<string, ServiceId[]> = {
+  "riloka-villas-ubud": ["web-software"],
   "swarma-villas": ["web-software"],
   "kaatrity-dental-care": ["ai-automation"],
   "sunhwa-beauty-app": ["web-software"],

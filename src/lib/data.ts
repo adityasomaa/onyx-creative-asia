@@ -42,6 +42,56 @@ export type Project = {
 // All of it lives in public/works/.
 export const PROJECTS: Project[] = [
   {
+    slug: "riloka-villas-ubud",
+    title: "Pre-Opening Villa Site",
+    client: "Riloka Villas Ubud",
+    blurb: "Eight private pool villas in Petulu, north of Ubud",
+    category: "Digital Presence",
+    year: "2026",
+    description:
+      "A website for eight private pool villas among the rice fields of Petulu, north of Ubud, built before they open. Three ways to stay, each with its own page, a café open to the village, and a register-your-interest form with its own date picker, so the first guests are on a list before the rates are out.",
+    cover: "/works/riloka-villas-ubud-demo.jpg",
+    preview: { video: "/works/riloka-villas-ubud-demo.mp4", card: "/works/riloka-villas-ubud-demo-card.mp4" },
+    tags: ["Web", "Villas", "Pre-opening"],
+    url: "https://rilokavillasubud.com",
+    urlLabel: "Visit site",
+    services: ["Digital Presence"],
+    location: "Petulu, Ubud · Bali",
+    scope: [
+      "Multi-page site: villas, experience, about, contact",
+      "A page for each way to stay: Sama, Wana, Loka and the whole property",
+      "The step-free Sama villas set out in detail, with an accessibility section",
+      "Register-interest form with its own date picker, guests and villa choice",
+      "A brand loader on the home page and page transitions throughout",
+      "Cookie consent: analytics and marketing only with permission",
+    ],
+    longDescription:
+      "Riloka is eight private pool villas in Petulu, among the rice fields north of Ubud, opening in December 2026. There are three ways to stay: four step-free Sama villas, three Wana villas and the two-bedroom Loka Villa, or the whole property for up to 18 guests. With no reviews and no rates yet, the site has to sell the place itself, so it leads with the setting, the villas and the café, and asks for one thing: register your interest. The form takes dates, guests and a villa, so Riloka can share opening dates and rates with those guests first, before they go out through the booking sites.",
+    study: {
+      overview:
+        "Riloka Villas Ubud, by Aligna, is eight private pool villas with walled gardens in Petulu, 15 to 25 minutes north of Ubud, with a café in the central building serving Balinese, Indonesian and familiar Western dishes. It opens in December 2026.",
+      needed: [
+        "A property opening in December 2026 needed guests before it had rates or reviews.",
+        "Three kinds of villa, and the whole property, had to read as clear choices.",
+        "Guests with access needs had to be able to judge the step-free Sama villas for themselves.",
+        "Interest had to reach Riloka directly, before the booking sites.",
+      ],
+      did: [
+        "Built the multi-page site: villas, experience, about and contact, with legal pages and cookie consent.",
+        "Gave Sama, Wana, Loka and the whole property their own pages with guests, bedrooms and features.",
+        "Wrote up the step-free route, the shower chair and the assisted pool entry, with measurements on request.",
+        "Built the register-interest form with its own date picker, guest count and villa choice.",
+        "Added a brand loader and page transitions, so the site moves at the pace of the place.",
+      ],
+      changed: [
+        "Guests choose a villa and dates before Riloka opens.",
+        "Opening dates and rates go to a list of interested guests first.",
+        "Guests with access needs can check the Sama villas before they ask.",
+        "The café and the fields sell the stay alongside the villas.",
+      ],
+    },
+  },
+  {
     slug: "swarma-villas",
     title: "Riverside Villa Site",
     client: "Swarma Villas",

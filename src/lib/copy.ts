@@ -15,7 +15,7 @@ export const NAV: { href: string; label: L; meta: L }[] = [
   { href: "/", label: l("Home", "Beranda", "首页", "ホーム"), meta: l("Bali, Indonesia", "Bali, Indonesia", "印尼 · 巴厘岛", "インドネシア・バリ") },
   { href: "/services", label: l("Services", "Layanan", "服务", "サービス"), meta: l("06", "06", "06", "06") },
   { href: "/#process", label: l("Process", "Proses", "流程", "プロセス"), meta: l("2–4 weeks", "2–4 minggu", "2–4 周", "2〜4週間") },
-  { href: "/projects", label: l("Projects", "Proyek", "项目", "プロジェクト"), meta: l("12", "12", "12", "12") },
+  { href: "/projects", label: l("Projects", "Proyek", "项目", "プロジェクト"), meta: l("13", "13", "13", "13") },
   { href: "/about", label: l("About", "Tentang", "关于", "私たちについて"), meta: l("One team", "Satu tim", "一支团队", "ひとつのチーム") },
   { href: "/notes", label: l("Notes", "Catatan", "笔记", "ノート"), meta: l("03", "03", "03", "03") },
   { href: "/enquire", label: l("Enquire", "Hubungi", "咨询", "お問い合わせ"), meta: l("1 day reply", "Balas 1 hari", "1 天内回复", "1日以内に返信") },

@@ -35,6 +35,48 @@ type ProjectTx = {
 };
 
 const PROJECT_TX: Record<string, ProjectTx> = {
+  "riloka-villas-ubud": {
+    title: { id: "Situs Vila Pra-Pembukaan", zh: "开业前的别墅网站", ja: "開業前のヴィラのサイト" },
+    blurb: { id: "Delapan vila kolam pribadi di Petulu, utara Ubud", zh: "乌布北边 Petulu 的八栋私人泳池别墅", ja: "ウブドの北、Petulu にあるプライベートプール付きの八棟のヴィラ" },
+    description: { id: "Website untuk delapan vila kolam pribadi di tengah sawah Petulu, utara Ubud, dibangun sebelum vilanya dibuka. Tiga cara menginap, masing-masing dengan halamannya sendiri, kafe yang terbuka untuk warga desa, dan formulir daftar minat dengan pemilih tanggalnya sendiri, supaya tamu pertama sudah ada di daftar sebelum tarifnya keluar.", zh: "为乌布北边 Petulu 稻田间的八栋私人泳池别墅做的网站，在开业之前就建好了。三种住法，各有自己的页面；一间对村里开放的咖啡馆；还有一张自带日期选择器的意向登记表，让第一批客人在房价公布之前就进了名单。", ja: "ウブドの北、Petulu の田んぼの中にあるプライベートプール付きの八棟のヴィラのために、開業前に作ったウェブサイトです。三つの泊まり方にそれぞれのページ、村にも開かれたカフェ、そして専用の日付ピッカーを備えた事前登録フォーム。料金が出る前に、最初のゲストがリストに並びます。" },
+    longDescription: { id: "Riloka adalah delapan vila kolam pribadi di Petulu, di tengah sawah di utara Ubud, yang dibuka Desember 2026. Ada tiga cara menginap: empat vila Sama tanpa tangga, tiga vila Wana, dan Loka Villa dua kamar, atau seluruh properti untuk sampai 18 tamu. Tanpa ulasan dan belum ada tarif, situsnya harus menjual tempatnya sendiri, jadi yang ditampilkan duluan adalah suasananya, vilanya, dan kafenya, dan yang diminta hanya satu hal: daftarkan minat Anda. Formulirnya mencatat tanggal, jumlah tamu, dan vila, supaya Riloka bisa membagikan tanggal pembukaan dan tarif ke tamu-tamu itu lebih dulu, sebelum dirilis lewat situs booking.", zh: "Riloka 是乌布北边 Petulu 稻田里的八栋私人泳池别墅，2026 年 12 月开业。有三种住法：四栋无台阶的 Sama 别墅、三栋 Wana 别墅、一栋两卧室的 Loka Villa，或者整处物业，最多住 18 人。没有评价，也还没有房价，网站只能靠地方本身来打动人，所以先讲环境、别墅和咖啡馆，然后只请客人做一件事：登记意向。表格记下日期、人数和想住的别墅，这样 Riloka 就能先把开业日期和房价发给这些客人，再放到预订网站上。", ja: "Riloka は、ウブドの北、Petulu の田んぼに建つプライベートプール付きの八棟のヴィラで、2026 年 12 月に開業します。泊まり方は三つ。段差のない Sama ヴィラが四棟、Wana ヴィラが三棟、二寝室の Loka Villa、あるいは最大 18 名で全棟貸し切り。レビューも料金もまだないので、サイトは場所そのものの魅力で伝える必要があります。だから環境、ヴィラ、カフェを先に見せ、お願いするのはひとつだけ、事前登録です。フォームは日付、人数、ヴィラを受け取り、Riloka は予約サイトに出す前に、まずそのゲストに開業日と料金を知らせられます。" },
+    location: { id: "Petulu, Ubud · Bali", zh: "Petulu，乌布 · 巴厘岛", ja: "Petulu、ウブド · バリ" },
+    scope: [
+      { id: "Situs multi-halaman: vila, pengalaman, tentang, kontak", zh: "多页面网站：别墅、体验、关于、联系", ja: "複数ページのサイト。ヴィラ、体験、概要、お問い合わせ" },
+      { id: "Halaman untuk tiap cara menginap: Sama, Wana, Loka, dan seluruh properti", zh: "每种住法各一页：Sama、Wana、Loka 和整处物业", ja: "泊まり方ごとのページ。Sama、Wana、Loka、全棟貸し切り" },
+      { id: "Vila Sama tanpa tangga dijelaskan detail, dengan bagian aksesibilitas", zh: "详细介绍无台阶的 Sama 别墅，并设无障碍专区", ja: "段差のない Sama ヴィラを詳しく紹介し、アクセシビリティの項目も用意" },
+      { id: "Formulir daftar minat dengan pemilih tanggal, jumlah tamu, dan pilihan vila sendiri", zh: "意向登记表，自带日期选择器、人数和别墅选项", ja: "専用の日付ピッカー、人数、ヴィラ選択を備えた事前登録フォーム" },
+      { id: "Loader brand di beranda dan transisi halaman di seluruh situs", zh: "首页的品牌加载动画，全站的页面转场", ja: "ホームのブランドローダーと、サイト全体のページ遷移" },
+      { id: "Persetujuan cookie: analytics dan marketing hanya dengan izin", zh: "Cookie 同意：分析和营销只在获得许可后启用", ja: "Cookie の同意。分析とマーケティングは許可を得たときだけ" },
+    ],
+    tags: [
+      { id: "Web", zh: "网页", ja: "ウェブ" },
+      { id: "Vila", zh: "别墅", ja: "ヴィラ" },
+      { id: "Pra-pembukaan", zh: "开业前", ja: "開業前" },
+    ],
+    study: {
+      overview: { id: "Riloka Villas Ubud, oleh Aligna, adalah delapan vila kolam pribadi bertaman tembok di Petulu, 15 sampai 25 menit di utara Ubud, dengan kafe di bangunan utama yang menyajikan masakan Bali, Indonesia, dan Barat yang akrab. Dibuka Desember 2026.", zh: "Riloka Villas Ubud 由 Aligna 打造，是 Petulu 的八栋带围墙花园的私人泳池别墅，在乌布以北 15 到 25 分钟车程，中央建筑里有一间咖啡馆，供应巴厘菜、印尼菜和常见的西餐。2026 年 12 月开业。", ja: "Riloka Villas Ubud は Aligna が手がける、塀に囲まれた庭とプライベートプールを持つ八棟のヴィラです。場所はウブドから北へ 15〜25 分の Petulu。中央の建物にはカフェがあり、バリ料理、インドネシア料理、なじみのある洋食を出します。開業は 2026 年 12 月です。" },
+      needed: [
+        { id: "Properti yang dibuka Desember 2026 butuh tamu sebelum punya tarif atau ulasan.", zh: "一处 2026 年 12 月才开业的物业，要在有房价和评价之前就找到客人。", ja: "2026 年 12 月に開業する施設が、料金もレビューもないうちにゲストを必要としていました。" },
+        { id: "Tiga jenis vila, dan seluruh properti, harus terbaca sebagai pilihan yang jelas.", zh: "三种别墅，加上整处物业，要让人一眼看出是清楚的选项。", ja: "三種類のヴィラと全棟貸し切りが、はっきりした選択肢として伝わる必要がありました。" },
+        { id: "Tamu dengan kebutuhan akses harus bisa menilai sendiri vila Sama yang tanpa tangga.", zh: "有无障碍需求的客人，要能自己判断无台阶的 Sama 别墅适不适合。", ja: "移動に配慮が必要なゲストが、段差のない Sama ヴィラを自分で判断できる必要がありました。" },
+        { id: "Minat tamu harus sampai langsung ke Riloka, sebelum ke situs booking.", zh: "客人的意向要先直接到 Riloka 手里，再轮到预订网站。", ja: "関心を持ったゲストの声が、予約サイトより先に Riloka に直接届く必要がありました。" },
+      ],
+      did: [
+        { id: "Membangun situs multi-halamannya: vila, pengalaman, tentang, dan kontak, dengan halaman legal dan persetujuan cookie.", zh: "搭建了多页面网站：别墅、体验、关于和联系，外加法律页面和 Cookie 同意。", ja: "複数ページのサイトを構築。ヴィラ、体験、概要、お問い合わせに、法的ページと Cookie の同意。" },
+        { id: "Memberi Sama, Wana, Loka, dan seluruh properti halaman masing-masing dengan jumlah tamu, kamar, dan fasilitasnya.", zh: "给 Sama、Wana、Loka 和整处物业各做了一页，写明人数、卧室和特色。", ja: "Sama、Wana、Loka、全棟貸し切りに、それぞれ人数、寝室、特徴を載せたページを用意しました。" },
+        { id: "Menuliskan jalur tanpa tangga, kursi mandi, dan bantuan masuk kolam, dengan ukuran tersedia atas permintaan.", zh: "写清了无台阶路线、淋浴椅和协助入池，尺寸可按需提供。", ja: "段差のない動線、シャワーチェア、プールへの介助付きの入水を説明し、寸法は依頼に応じて提供。" },
+        { id: "Membangun formulir daftar minat dengan pemilih tanggal, jumlah tamu, dan pilihan vila sendiri.", zh: "做了意向登记表，自带日期选择器、人数和别墅选项。", ja: "専用の日付ピッカー、人数、ヴィラ選択を備えた事前登録フォームを構築しました。" },
+        { id: "Menambahkan loader brand dan transisi halaman, supaya situsnya bergerak seirama dengan tempatnya.", zh: "加了品牌加载动画和页面转场，让网站的节奏和这个地方一样慢下来。", ja: "ブランドローダーとページ遷移を加え、サイトがこの場所の速度で動くようにしました。" },
+      ],
+      changed: [
+        { id: "Tamu memilih vila dan tanggal sebelum Riloka dibuka.", zh: "客人在 Riloka 开业前就选好了别墅和日期。", ja: "ゲストは Riloka の開業前に、ヴィラと日付を選べます。" },
+        { id: "Tanggal pembukaan dan tarif dikirim lebih dulu ke daftar tamu yang berminat.", zh: "开业日期和房价先发给登记过意向的客人。", ja: "開業日と料金は、まず登録したゲストのリストに届きます。" },
+        { id: "Tamu dengan kebutuhan akses bisa mengecek vila Sama sebelum bertanya.", zh: "有无障碍需求的客人，开口问之前就能先看清 Sama 别墅。", ja: "移動に配慮が必要なゲストは、問い合わせる前に Sama ヴィラを確かめられます。" },
+        { id: "Kafe dan sawahnya ikut menjual pengalaman menginap, di samping vilanya.", zh: "咖啡馆和稻田，和别墅一起成了入住的理由。", ja: "カフェと田んぼが、ヴィラと並んで滞在の魅力を伝えます。" },
+      ],
+    },
+  },
   "swarma-villas": {
     title: { id: "Situs Vila di Tepi Sungai", zh: "河畔别墅网站", ja: "川辺のヴィラのサイト" },
     blurb: { id: "Rumah jati dan bambu di tepi sungai di Ubud", zh: "乌布河边的柚木屋与竹屋", ja: "ウブドの川沿いに建つチークと竹の家" },
